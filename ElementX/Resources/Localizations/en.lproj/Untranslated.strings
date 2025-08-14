@@ -1,0 +1,16 @@
+/* This file can be used to temporarily add strings to the project without needing to use Localazy. */
+/***** None of the strings in here will be available for translation *****/
+
+/* Used for testing */
+"untranslated" = "Untranslated";
+
+// MARK: - Soft logout
+
+"soft_logout_signin_title" = "Đăng nhập";
+"soft_logout_signin_notice" = "Quản trị viên máy chủ nhà của bạn (%1$s) đã đăng xuất tài khoản %2$s (%3$s) của bạn.";
+"soft_logout_signin_e2e_warning_notice" = "Đăng nhập để khôi phục khóa mã hóa được lưu trữ độc quyền trên thiết bị này. Bạn cần chúng để đọc tất cả tin nhắn bảo mật của mình trên bất kỳ thiết bị nào.";
+"soft_logout_clear_data_title" = "Xóa dữ liệu cá nhân";
+"soft_logout_clear_data_notice" = "Cảnh báo: Dữ liệu cá nhân của bạn (bao gồm khóa mã hóa) vẫn được lưu trữ trên thiết bị này.\n\nXóa nó nếu bạn đã hoàn thành việc sử dụng thiết bị này, hoặc muốn đăng nhập vào tài khoản khác.";
+"soft_logout_clear_data_submit" = "Xóa tất cả dữ liệu";
+"soft_logout_clear_data_dialog_title" = "Xóa dữ liệu";
+"soft_logout_clear_data_dialog_content" = "Xóa tất cả dữ liệu hiện đang được lưu trữ trên thiết bị này?\nĐăng nhập lại để truy cập dữ liệu tài khoản và tin nhắn của bạn.";

@@ -1,0 +1,5 @@
+"NSCameraUsageDescription" = "Ottaakseen kuvia tai videoita ja lähettääkseen ne viestinä, SevenChat tarvitsee luvan kameraan.";
+"NSFaceIDUsageDescription" = "Face ID:tä käytetään sovelluksesi avaamiseen.";
+"NSLocationWhenInUseUsageDescription" = "Myönnä lupa sijaintiisi, jotta SevenChat voi jakaa sen.";
+"NSMicrophoneUsageDescription" = "Ääniviestien tallentamiseen ja lähettämiseen SevenChat:n on päästävä käsiksi mikrofoniin.";
+"NSPhotoLibraryUsageDescription" = "Tämän avulla voit tallentaa kuvia ja videoita valokuvakirjastoosi.";

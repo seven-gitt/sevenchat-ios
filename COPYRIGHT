@@ -1,0 +1,32 @@
+SevenChat iOS
+Copyright (C) 2025 SevenChat Team
+
+This software is based on Element X iOS:
+Copyright (c) 2022 - 2025 New Vector Ltd
+
+---
+
+SevenChat iOS is a fork of Element X iOS with the following modifications:
+- Custom branding and app name
+- Custom server configuration
+- Modified bundle identifiers
+- Custom visual elements and assets
+
+---
+
+Original Element X iOS Information:
+- Repository: https://github.com/element-hq/element-x-ios
+- License: GNU Affero General Public License v3
+- Copyright: Copyright (c) 2022 - 2025 New Vector Ltd
+
+---
+
+This software is licensed under the GNU Affero General Public License v3.
+For the full license text, see the LICENSE file.
+
+---
+
+Contact Information:
+- SevenChat Team
+- Source Code: https://github.com/seven-gitt/sevenchat-ios
+- License: GNU Affero General Public License v3

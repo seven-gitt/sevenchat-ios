@@ -1,0 +1,5 @@
+"NSCameraUsageDescription" = "Pildistamiseks ja videote salvestamiseks sõnumite saatmise kontekstis vajab SevenChat ligipääsu kaamerale.";
+"NSFaceIDUsageDescription" = "Ligipääsuks sinu rakendusele on kasutusel Face ID";
+"NSLocationWhenInUseUsageDescription" = "Oma asukoha jagamisel luba rakendusel SevenChat tuvastada sinu asukohta.";
+"NSMicrophoneUsageDescription" = "Heli salvestamiseks sõnumite saatmise kontekstis vajab SevenChat ligipääsu mikrofonile.";
+"NSPhotoLibraryUsageDescription" = "Võimaldab salvestada fotosid ja videoid nutiseadme meediapanka.";

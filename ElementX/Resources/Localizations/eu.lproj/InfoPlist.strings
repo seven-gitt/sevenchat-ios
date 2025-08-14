@@ -1,0 +1,5 @@
+"NSCameraUsageDescription" = "Argazkiak edo bideoak egiteko eta mezu gisa bidaltzeko SevenChat-k kamerarako sarbidea behar du.";
+"NSFaceIDUsageDescription" = "Aplikaziora sartzeko Face ID erabiltzen da.";
+"NSLocationWhenInUseUsageDescription" = "Grant location access so that SevenChat can share your location.";
+"NSMicrophoneUsageDescription" = "To record and send messages with audio, SevenChat needs to access the microphone.";
+"NSPhotoLibraryUsageDescription" = "This lets you save images and videos to your photo library.";
